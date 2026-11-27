@@ -23,7 +23,7 @@ public class StudentService {
 			dao.save(id, name, percentage,age ,course);
 	}
 	
-	public void update(Student student)
+	public void updateStudent(Student student)
 	{
 		int id=student.getId();
 		String name=student.getName();
@@ -38,7 +38,7 @@ public class StudentService {
 	}
 	
 	
-	public int delete(int id)
+	public int deleteStudent(int id)
 	{
 		int update=0;
 		if(id<0)

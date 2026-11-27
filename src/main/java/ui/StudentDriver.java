@@ -68,14 +68,14 @@ public class StudentDriver {
 					String course=sc.nextLine();
 					
 					Student student=new Student(id,name,percentage,age,course);
-					service.update(student);
+					service.updateStudent(student);
 					break;
 				}
 				case 3:{
 					System.out.println("Enter the id");
 					int id=sc.nextInt();
 					
-					if(service.delete(id)==0)
+					if(service.deleteStudent(id)==0)
 						System.out.println("no data found with id "+id);
 					else
 						System.out.println("details with id "+id+" deleted");
